@@ -115,10 +115,10 @@ Per chi riparte, anche dopo una pausa o una compressione del contesto:
 | Branch | Commit | Contenuto |
 |--------|--------|-----------|
 | `master` | ultimo commit | tutto, fino allo strumento Impara: avanzamento rapido del 2026-11-01 a `feature/tools`, poi, lo stesso giorno, a `feature/dialog-resize`; il 2026-11-23 a `feature/learn-to-draw`; il 2026-11-24 a `lessons-hard-ten` e il 2026-11-25 a `lessons-cat-fox`, a `feature/lesson-import` e a `feature/lesson-rename` (tutti caricati su `origin`). Il lavoro nuovo parte da qui, su un branch nuovo |
-| `lessons-hard-ten` | come `master`, solo locale | dieci lezioni difficili nuove in `lessons/hard`, il loro script (`devtools/content/lessonkit/`), documentazione (27 lezioni) e file di progetto; già unito in `master` (2026-11-24) |
-| `lessons-cat-fox` | come `master`, solo locale | gatto e volpe con gli amici (quattro lezioni difficili), livello Difficile da 7 a 100 passi, documentazione (31 lezioni) e file di progetto; già unito in `master` (2026-11-25) |
-| `feature/lesson-rename` | come `master`, solo locale | pulsante "Rinomina" di Impara (`lesson_rename()`, scrittura del nome sulla scheda), icona, etichette di Impara un po' più strette, testi in italiano, comando `type` di `headless.c`, documentazione e file di progetto; già unito in `master` (2026-11-25) |
-| `feature/lesson-import` | come `master`, solo locale | pulsante "Aggiungi" di Impara (`lessons_in_folder()`, `lesson_import()`), icona, testi in italiano, documentazione e file di progetto; già unito in `master` (2026-11-25) |
+| `lessons-hard-ten` | in `master`, anche su `origin` (dal 2026-12-20) | dieci lezioni difficili nuove in `lessons/hard`, il loro script (`devtools/content/lessonkit/`), documentazione (27 lezioni) e file di progetto; già unito in `master` (2026-11-24) |
+| `lessons-cat-fox` | in `master`, anche su `origin` (dal 2026-12-20) | gatto e volpe con gli amici (quattro lezioni difficili), livello Difficile da 7 a 100 passi, documentazione (31 lezioni) e file di progetto; già unito in `master` (2026-11-25) |
+| `feature/lesson-rename` | in `master`, anche su `origin` (dal 2026-12-20) | pulsante "Rinomina" di Impara (`lesson_rename()`, scrittura del nome sulla scheda), icona, etichette di Impara un po' più strette, testi in italiano, comando `type` di `headless.c`, documentazione e file di progetto; già unito in `master` (2026-11-25) |
+| `feature/lesson-import` | in `master`, anche su `origin` (dal 2026-12-20) | pulsante "Aggiungi" di Impara (`lessons_in_folder()`, `lesson_import()`), icona, testi in italiano, documentazione e file di progetto; già unito in `master` (2026-11-25) |
 | `feature/learn-to-draw` | come `master` | strumento Impara con lezioni e voce; correzione per GCC 15 (C23); prove senza finestra; build senza pacchetti `-dev`; documentazione (§5sexies); già unito in `master` (2026-11-23) |
 | `docs/authors` | come `master` | Paolo Pierno tra i contributori (`docs/AUTHORS.txt`, intestazione di `crossstitch.c`); già unito in `master` |
 | `feature/dialog-resize` | `fc88915` | i dialoghi si rifanno alla nuova dimensione (`6bfe48f`, `41af788`) e file di progetto; già unito in `master` |
@@ -2507,3 +2507,16 @@ si scrive sulla scheda, Invio o un clic salvano, Esc annulla.
 
 Stato alla chiusura: `master` uguale a `feature/lesson-rename` e in pari
 con `origin/master`. Resta la prova a mano in finestra.
+
+### 2026-12-20 — Push completo
+
+Richiesta dell'utente: commit e push completo. Niente da committare
+(cartella pulita, `master` in pari con `origin/master`); caricati su
+`origin` i quattro branch che erano solo locali (`feature/lesson-import`,
+`feature/lesson-rename`, `lessons-cat-fox`, `lessons-hard-ten`), tutti
+già contenuti in `master`, con il loro upstream impostato. Questa nota
+sul branch `notes/branches-pushed`, unito in `master` (avanzamento
+rapido) e caricato anch'esso.
+
+Stato alla chiusura: tutti i branch locali hanno il loro corrispondente
+su `origin`, in pari.

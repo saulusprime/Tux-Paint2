@@ -494,3 +494,5 @@ Formato: `- [x] AAAA-MM-GG — Titolo — esito/note`
 - [x] 2026-11-25 — Unione in `master` di `feature/lesson-rename` e
   installazione in `~/.local` — avanzamento rapido e push, su richiesta
   dell'utente; binario installato provato senza finestra.
+- [x] 2026-12-20 — Push completo — su richiesta dell'utente: caricati su
+  `origin` i quattro branch solo locali (già tutti in `master`).
